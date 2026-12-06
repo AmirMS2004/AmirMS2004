@@ -45,33 +45,30 @@ const amir = {
 ## 🚀 Featured projects
 
 <p align="center">
-  <a href="https://github.com/AmirMS2004/Dynamic-Island-Persian"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AmirMS2004&repo=Dynamic-Island-Persian&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=79c0ff&icon_color=7ee787" alt="Dynamic Island"/></a>
-  <a href="https://github.com/AmirMS2004/takhteh"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AmirMS2004&repo=takhteh&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=79c0ff&icon_color=7ee787" alt="Takhteh"/></a>
-  <a href="https://github.com/AmirMS2004/siamak-desktopcat"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AmirMS2004&repo=siamak-desktopcat&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=79c0ff&icon_color=7ee787" alt="Siamak"/></a>
-  <a href="https://github.com/AmirMS2004/student-project-management-system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AmirMS2004&repo=student-project-management-system&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=79c0ff&icon_color=7ee787" alt="Student PMS"/></a>
+  <a href="https://github.com/AmirMS2004/Dynamic-Island-Persian"><img src="./assets/projects/dynamic-island.svg" width="49%" alt="Dynamic Island for Windows"/></a>
+  <a href="https://github.com/AmirMS2004/takhteh"><img src="./assets/projects/takhteh.svg" width="49%" alt="Takhteh"/></a>
+  <a href="https://github.com/AmirMS2004/siamak-desktopcat"><img src="./assets/projects/siamak.svg" width="49%" alt="Siamak desktop cat"/></a>
+  <a href="https://github.com/AmirMS2004/student-project-management-system"><img src="./assets/projects/student-pms.svg" width="49%" alt="Student Project Management"/></a>
 </p>
 
-| Project | What it is | Built with |
-|:--|:--|:--|
-| 🏝️ **Dynamic Island for Windows** | A fluid pill overlay inspired by the iPhone, 60 FPS with a tiny footprint | `Win32` `Direct2D` |
-| 📋 **Takhteh** | Persian RTL kanban with an AI assistant, live sync and undo | `Next.js` `FastAPI` `WebSocket` `Docker` |
-| 🐈‍⬛ **Siamak** | A quiet black cat that lives on your desktop and types with you | `C#` |
-| 🎓 **Student PMS** | Capstone project management: reports, meetings, grading, defenses | `FastAPI` `React` |
-| 🤖 **Trello → Telegram** | Serverless bot for due-date reminders and mentions | `Apps Script` |
+<p align="center">
+  🤖 Also: <a href="https://github.com/AmirMS2004/trello-telegram-reminder"><b>Trello → Telegram reminder</b></a>, a serverless bot for due dates and mentions (Google Apps Script)
+</p>
 
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AmirMS2004&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=79c0ff&icon_color=7ee787&include_all_commits=true&count_private=true" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmirMS2004&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=79c0ff&langs_count=8" alt="top languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AmirMS2004&theme=github_dark" width="100%" alt="contributions"/>
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AmirMS2004&theme=github_dark" width="32%" alt="stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AmirMS2004&theme=github_dark" width="32%" alt="languages by repo"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AmirMS2004&theme=github_dark" width="32%" alt="languages by commit"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=AmirMS2004&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8957E5&fire=7EE787&currStreakLabel=79C0FF" alt="streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AmirMS2004&bg_color=0d1117&color=79c0ff&line=8957e5&point=7ee787&area=true&area_color=1f6feb&hide_border=true" width="100%" alt="activity graph"/>
 </p>
 
 ## 🐍 Contribution snake

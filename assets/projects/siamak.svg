@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="150" viewBox="0 0 430 150" role="img" aria-label="Siamak — Desktop Cat">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7ee787"/><stop offset="0.5" stop-color="#79c0ff"/><stop offset="1" stop-color="#d2a8ff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif; }
+    .title { font-size: 17px; font-weight: 700; fill: #79c0ff; }
+    .desc { font-size: 13px; fill: #8b949e; }
+    .tag { font-size: 11.5px; font-weight: 600; font-family: Consolas,'JetBrains Mono',monospace; }
+    .card { opacity: 0; animation: in 0.7s ease-out 0.30s forwards; }
+    @keyframes in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+  <g class="card">
+    <rect x="1" y="1" width="428" height="148" rx="12" fill="#0d1117" stroke="url(#g)" stroke-width="1.4"/>
+    <text x="22" y="38" font-size="20">🐈‍⬛</text>
+    <text x="54" y="37" class="title">Siamak — Desktop Cat</text>
+    <text x="408" y="37" text-anchor="end" font-size="13" fill="#30363d" font-family="Consolas,monospace">&lt;/&gt;</text>
+    <text x="22" y="70" class="desc">A quiet black cat that types along with you</text><text x="22" y="90" class="desc">and covers his eyes on password fields.</text>
+    <rect x="22" y="112" width="41" height="22" rx="11" fill="#178600" fill-opacity="0.15" stroke="#178600" stroke-opacity="0.5"/><circle cx="33" cy="123" r="3.5" fill="#178600"/><text x="41" y="127.5" class="tag" fill="#178600">C#</text><rect x="70.8" y="112" width="48" height="22" rx="11" fill="#d2a8ff" fill-opacity="0.15" stroke="#d2a8ff" stroke-opacity="0.5"/><circle cx="81.8" cy="123" r="3.5" fill="#d2a8ff"/><text x="89.8" y="127.5" class="tag" fill="#d2a8ff">WPF</text><rect x="127.0" y="112" width="78" height="22" rx="11" fill="#e3b341" fill-opacity="0.15" stroke="#e3b341" stroke-opacity="0.5"/><circle cx="138.0" cy="123" r="3.5" fill="#e3b341"/><text x="146.0" y="127.5" class="tag" fill="#e3b341">Offline</text>
+  </g>
+</svg>
