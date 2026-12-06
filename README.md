@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,50:1f6feb,100:8957e5&text=Amirmorteza%20Salari&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Computer%20Engineer%20%E2%80%A2%20Builder%20of%20Native%20%26%20Web%20Things&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="header"/>
+  <img src="./assets/header.svg" width="100%" alt="Amirmorteza Salari"/>
 </p>
 
 <p align="center">

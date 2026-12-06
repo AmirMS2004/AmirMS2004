@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Amirmorteza Salari — Computer Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.5" stop-color="#1f6feb"/>
+      <stop offset="1" stop-color="#8957e5"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d2a8ff"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .name { font: 800 50px 'Segoe UI','Inter',-apple-system,Helvetica,Arial,sans-serif; fill: url(#txt); letter-spacing: 1px; opacity: 0; animation: up 1s ease-out .2s forwards; }
+    .sub  { font: 500 17px Consolas,'JetBrains Mono',monospace; fill: #c9d1d9; opacity: 0; animation: up 1s ease-out .7s forwards; }
+    .code { font: 14px Consolas,'JetBrains Mono',monospace; fill: #ffffff; opacity: .10; }
+    @keyframes up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+
+  <rect width="1000" height="220" fill="url(#bg)"/>
+
+  <!-- faint code in the background -->
+  <text x="24" y="34" class="code">#include &lt;d2d1.h&gt;</text>
+  <text x="790" y="30" class="code">await db.commit()</text>
+  <text x="40" y="150" class="code">const ui = useState();</text>
+  <text x="800" y="140" class="code">public class Cat { }</text>
+
+  <!-- two moving waves at the bottom -->
+  <path fill="#0d1117" fill-opacity="0.55">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 180 Q 125 150 250 180 T 500 180 T 750 180 T 1000 180 V220 H0 Z;
+              M0 180 Q 125 205 250 180 T 500 180 T 750 180 T 1000 180 V220 H0 Z;
+              M0 180 Q 125 150 250 180 T 500 180 T 750 180 T 1000 180 V220 H0 Z"/>
+  </path>
+  <path fill="#0d1117">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0 195 Q 166 215 333 195 T 666 195 T 1000 195 V220 H0 Z;
+              M0 195 Q 166 178 333 195 T 666 195 T 1000 195 V220 H0 Z;
+              M0 195 Q 166 215 333 195 T 666 195 T 1000 195 V220 H0 Z"/>
+  </path>
+
+  <text x="500" y="98" text-anchor="middle" class="name">Amirmorteza Salari</text>
+  <text x="500" y="134" text-anchor="middle" class="sub">&lt;Computer Engineer /&gt;  ·  native &amp; web builder</text>
+</svg>
